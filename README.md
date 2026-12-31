@@ -5,6 +5,8 @@ CS 6375 Machine Learning — Final Project (Type 1: ML problem and solution)
 major leagues so that the player the club actually brings in appears near the top? Rankings are
 built from FIFA 15–22 player attributes and evaluated against 7,910 real replacement events.
 
+**Full report:** [Project_Report-CS6375.pdf](Project_Report-CS6375.pdf) (21 pages)
+
 ---
 
 ## 1. Folder structure
@@ -13,6 +15,7 @@ built from FIFA 15–22 player attributes and evaluated against 7,910 real repla
 project_code/
 ├── README.md                 this file
 ├── requirements.txt          Python dependencies
+├── Project_Report-CS6375.pdf full written report
 ├── code/                     all source code (run from the project_code/ folder)
 │   ├── config.py             every design decision: paths, seed, leagues, positions, split
 │   ├── common.py             shared pools, pair features and ranking metrics
