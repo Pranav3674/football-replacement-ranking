@@ -1,0 +1,6 @@
+model,params,val_ROC_AUC,test_accuracy,test_precision,test_recall,test_F1,test_ROC_AUC,test_avg_precision
+Majority-class dummy,{},0.5,0.5753,0.0,0.0,0.0,0.5,0.4247
+Logistic regression,"{'C': 0.01, 'penalty': 'l2'}",0.6153,0.5912,0.562,0.1692,0.2601,0.5893,0.5016
+Decision tree,"{'max_depth': 5, 'min_samples_leaf': 50}",0.5797,0.5867,0.5556,0.1342,0.2162,0.5483,0.4625
+Random forest,"{'max_depth': None, 'min_samples_leaf': 5, 'n_estimators': 200}",0.598,0.5842,0.5321,0.1739,0.2621,0.578,0.4907
+Gradient boosting,"{'learning_rate': 0.05, 'max_depth': 3, 'n_estimators': 200}",0.5968,0.5783,0.5138,0.1307,0.2084,0.5734,0.4855

@@ -1,0 +1,58 @@
+league_level,league_name,versions,first_version,last_version,mean_clubs,mean_starter_overall,in_top20
+1.0,English Premier League,8,15,22,20.0,78.3,True
+1.0,Spain Primera Division,8,15,22,20.0,78.1,True
+1.0,German 1. Bundesliga,8,15,22,18.0,76.7,True
+1.0,Ukrainian Premier League,7,15,22,1.6,76.5,False
+1.0,Italian Serie A,8,15,22,20.0,76.2,True
+1.0,French Ligue 1,8,15,22,20.0,74.8,True
+1.0,Greek Super League,7,15,22,3.6,73.2,False
+1.0,Campeonato Brasileiro Série A,7,16,22,16.8,73.0,False
+1.0,Czech Republic Gambrinus Liga,5,18,22,2.8,73.0,False
+1.0,Croatian Prva HNL,3,19,22,1.5,72.5,False
+1.0,Portuguese Liga ZON SAGRES,8,15,22,18.0,71.7,True
+1.0,Russian Premier League,7,15,22,14.4,71.5,False
+1.0,Turkish Süper Lig,8,15,22,18.7,71.5,True
+1.0,Hungarian Nemzeti Bajnokság I,1,22,22,1.0,71.3,False
+1.0,Mexican Liga MX,8,15,22,18.1,70.5,True
+1.0,Holland Eredivisie,8,15,22,18.0,69.8,True
+1.0,Belgian Jupiler Pro League,8,15,22,16.6,69.6,True
+1.0,USA Major League Soccer,8,15,22,23.0,69.5,True
+1.0,Argentina Primera División,8,15,22,26.5,69.4,True
+1.0,South African Premier Division,7,15,22,2.0,69.4,False
+1.0,Cypriot First Division,1,22,22,1.0,69.3,False
+1.0,UAE Arabian Gulf League,2,21,22,1.0,69.1,False
+1.0,Chilian Campeonato Nacional,8,15,22,15.2,67.8,True
+1.0,Colombian Liga Postobón,8,15,22,18.4,67.0,True
+1.0,Japanese J. League Division 1,6,17,22,18.4,66.7,True
+1.0,Paraguayan Primera División,2,21,22,7.0,66.7,False
+1.0,Ecuadorian Serie A,2,21,22,7.6,66.5,False
+1.0,Saudi Abdul L. Jameel League,8,15,22,15.0,66.4,True
+1.0,Swiss Super League,8,15,22,10.0,66.2,True
+1.0,Chinese Super League,4,19,22,16.0,66.1,False
+1.0,Danish Superliga,8,15,22,13.1,65.9,True
+1.0,Korean K League 1,8,15,22,12.0,65.9,True
+1.0,Uruguayan Primera División,2,21,22,6.0,65.9,False
+1.0,Austrian Football Bundesliga,8,15,22,11.1,65.8,True
+1.0,Australian Hyundai A-League,8,15,22,10.7,65.5,False
+1.0,Norwegian Eliteserien,8,15,22,16.0,65.4,False
+1.0,Polish T-Mobile Ekstraklasa,8,15,22,16.2,65.4,False
+1.0,Scottish Premiership,8,15,22,12.0,65.4,False
+1.0,Swedish Allsvenskan,8,15,22,16.0,65.4,False
+1.0,Peruvian Primera División,2,21,22,6.0,65.2,False
+1.0,Romanian Liga I,3,20,22,15.4,65.2,False
+1.0,Liga de Fútbol Profesional Boliviano,2,21,22,6.5,65.0,False
+1.0,Finnish Veikkausliiga,5,17,22,1.0,63.4,False
+1.0,Venezuelan Primera División,2,21,22,6.0,62.5,False
+1.0,Indian Super League,1,22,22,11.0,60.4,False
+1.0,Rep. Ireland Airtricity League,8,15,22,11.1,58.5,False
+2.0,Campeonato Brasileiro Série B,1,17,17,5.0,69.8,False
+2.0,English League Championship,8,15,22,24.0,69.7,False
+2.0,Spanish Segunda División,8,15,22,22.0,69.0,False
+2.0,German 2. Bundesliga,8,15,22,18.0,68.8,False
+2.0,Italian Serie B,8,15,22,20.0,67.2,False
+2.0,French Ligue 2,8,15,22,20.0,66.5,False
+2.0,Scottish Championship,1,15,15,1.0,63.7,False
+3.0,German 3. Bundesliga,5,18,22,20.0,64.7,False
+3.0,English League One,8,15,22,24.0,64.1,False
+4.0,English League Two,8,15,22,24.0,61.5,False
+5.0,English National League,1,22,22,1.0,61.5,False

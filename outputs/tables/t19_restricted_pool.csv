@@ -1,0 +1,7 @@
+method,events,hit@10,hit@50,hit@100,median_rank,MRR,mean_percentile,coverage,pool,median_pool_size
+kNN (scaled style),1328,0.0083,0.0437,0.0761,1029.0,0.0068,0.3431,1.0,full,3709.0
+kNN (scaled style),1299,0.0085,0.0446,0.0778,979.0,0.007,0.3487,0.9782,affordable (<=1.5x club's top value),3468.0
+Gradient boosting (all features),1328,0.5105,0.6559,0.7274,8.5,0.2571,0.064,1.0,full,3709.0
+Gradient boosting (all features),1299,0.5219,0.6713,0.7406,7.0,0.2628,0.0607,0.9782,affordable (<=1.5x club's top value),3468.0
+Logistic regression (all features),1328,0.503,0.6476,0.7244,9.5,0.2506,0.0707,1.0,full,3709.0
+Logistic regression (all features),1299,0.515,0.6651,0.7367,8.0,0.2565,0.0665,0.9782,affordable (<=1.5x club's top value),3468.0

@@ -1,0 +1,12 @@
+breakdown,value,events,GB_hit@50,GB_MRR,kNN_hit@50,kNN_MRR
+internal,False,667,0.3148,0.0196,0.054,0.0069
+internal,True,661,1.0,0.4968,0.0333,0.0067
+position_group,AM,40,0.75,0.4387,0.05,0.0059
+position_group,CB,322,0.6211,0.2611,0.0528,0.0088
+position_group,CM,130,0.7231,0.2907,0.0615,0.0122
+position_group,DM,91,0.7253,0.3498,0.044,0.0168
+position_group,FB,248,0.6532,0.1986,0.0484,0.0047
+position_group,ST,267,0.6217,0.2416,0.0337,0.0036
+position_group,W,230,0.6652,0.2455,0.0261,0.0031
+window_t,20,652,0.6856,0.27,0.0414,0.007
+window_t,21,676,0.6272,0.2447,0.0459,0.0066

@@ -1,0 +1,145 @@
+case,list,rank,short_name,club_name,league_name,age,overall,value_eur
+Mané leaves Liverpool,Style twin,1,Gabriel Jesus,Manchester City,English Premier League,24,83,52500000.0
+Mané leaves Liverpool,Style twin,2,K. Mbappé,Paris Saint-Germain,French Ligue 1,22,91,194000000.0
+Mané leaves Liverpool,Style twin,3,M. Suárez,River Plate,Argentina Primera División,33,79,11000000.0
+Mané leaves Liverpool,Style twin,4,Diogo Jota,Liverpool,English Premier League,24,82,46000000.0
+Mané leaves Liverpool,Style twin,5,Rodrigo,Leeds United,English Premier League,30,79,17000000.0
+Mané leaves Liverpool,Most likely (GB),1,M. Salah,Liverpool,English Premier League,29,89,101000000.0
+Mané leaves Liverpool,Most likely (GB),2,Diogo Jota,Liverpool,English Premier League,24,82,46000000.0
+Mané leaves Liverpool,Most likely (GB),3,Roberto Firmino,Liverpool,English Premier League,29,85,54000000.0
+Mané leaves Liverpool,Most likely (GB),4,T. Minamino,Liverpool,English Premier League,26,75,6500000.0
+Mané leaves Liverpool,Most likely (GB),5,H. Elliott,Liverpool,English Premier League,18,73,7000000.0
+Mané leaves Liverpool,Most likely external (GB),1,P. Aubameyang,Arsenal,English Premier League,32,85,43500000.0
+Mané leaves Liverpool,Most likely external (GB),2,H. Son,Tottenham Hotspur,English Premier League,28,89,104000000.0
+Mané leaves Liverpool,Most likely external (GB),3,T. Werner,Chelsea,English Premier League,25,84,56500000.0
+Mané leaves Liverpool,Most likely external (GB),4,M. Rashford,Manchester United,English Premier League,23,85,77500000.0
+Mané leaves Liverpool,Most likely external (GB),5,J. Vardy,Leicester City,English Premier League,34,86,33000000.0
+Mané leaves Liverpool,"Value pick (<=50% value, age<=25)",1,Diogo Jota,Liverpool,English Premier League,24,82,46000000.0
+Mané leaves Liverpool,"Value pick (<=50% value, age<=25)",2,R. Borré,Eintracht Frankfurt,German 1. Bundesliga,25,78,19000000.0
+Mané leaves Liverpool,"Value pick (<=50% value, age<=25)",3,Richarlison,Everton,English Premier League,24,82,46500000.0
+Casemiro leaves Real Madrid,Style twin,1,W. Ndidi,Leicester City,English Premier League,24,85,66500000.0
+Casemiro leaves Real Madrid,Style twin,2,J. Kucka,Watford,English Premier League,34,77,4900000.0
+Casemiro leaves Real Madrid,Style twin,3,S. McTominay,Manchester United,English Premier League,24,80,27500000.0
+Casemiro leaves Real Madrid,Style twin,4,Fernando,Sevilla FC,Spain Primera Division,33,84,21000000.0
+Casemiro leaves Real Madrid,Style twin,5,K. Phillips,Leeds United,English Premier League,25,81,32500000.0
+Casemiro leaves Real Madrid,Most likely (GB),1,E. Camavinga,Real Madrid CF,Spain Primera Division,18,78,29500000.0
+Casemiro leaves Real Madrid,Most likely (GB),2,Dani Ceballos,Real Madrid CF,Spain Primera Division,24,77,14500000.0
+Casemiro leaves Real Madrid,Most likely (GB),3,Blanco,Real Madrid CF,Spain Primera Division,20,71,4500000.0
+Casemiro leaves Real Madrid,Most likely (GB),4,Sergio Busquets,FC Barcelona,Spain Primera Division,32,86,45000000.0
+Casemiro leaves Real Madrid,Most likely (GB),5,Koke,Atlético de Madrid,Spain Primera Division,29,85,52500000.0
+Casemiro leaves Real Madrid,Most likely external (GB),1,Sergio Busquets,FC Barcelona,Spain Primera Division,32,86,45000000.0
+Casemiro leaves Real Madrid,Most likely external (GB),2,Koke,Atlético de Madrid,Spain Primera Division,29,85,52500000.0
+Casemiro leaves Real Madrid,Most likely external (GB),3,T. Delaney,Sevilla FC,Spain Primera Division,29,81,22000000.0
+Casemiro leaves Real Madrid,Most likely external (GB),4,U. Račić,Valencia CF,Spain Primera Division,23,78,28000000.0
+Casemiro leaves Real Madrid,Most likely external (GB),5,Fernando,Sevilla FC,Spain Primera Division,33,84,21000000.0
+Casemiro leaves Real Madrid,"Value pick (<=50% value, age<=25)",1,S. McTominay,Manchester United,English Premier League,24,80,27500000.0
+Casemiro leaves Real Madrid,"Value pick (<=50% value, age<=25)",2,K. Phillips,Leeds United,English Premier League,25,81,32500000.0
+Casemiro leaves Real Madrid,"Value pick (<=50% value, age<=25)",3,P. Rosario,OGC Nice,French Ligue 1,24,75,7500000.0
+De Ligt leaves Juventus,Style twin,1,N. Otamendi,SL Benfica,Portuguese Liga ZON SAGRES,33,81,12500000.0
+De Ligt leaves Juventus,Style twin,2,V. van Dijk,Liverpool,English Premier League,29,89,86000000.0
+De Ligt leaves Juventus,Style twin,3,Iñigo Martínez,Athletic Club de Bilbao,Spain Primera Division,30,81,21000000.0
+De Ligt leaves Juventus,Style twin,4,M. Akanji,Borussia Dortmund,German 1. Bundesliga,25,80,25000000.0
+De Ligt leaves Juventus,Style twin,5,Diego Carlos,Sevilla FC,Spain Primera Division,28,82,30500000.0
+De Ligt leaves Juventus,Most likely (GB),1,L. Bonucci,Juventus,Italian Serie A,34,85,17500000.0
+De Ligt leaves Juventus,Most likely (GB),2,Danilo,Juventus,Italian Serie A,29,81,22500000.0
+De Ligt leaves Juventus,Most likely (GB),3,G. Chiellini,Juventus,Italian Serie A,36,86,12000000.0
+De Ligt leaves Juventus,Most likely (GB),4,M. Demiral,Atalanta,Italian Serie A,23,77,15000000.0
+De Ligt leaves Juventus,Most likely (GB),5,D. Rugani,Juventus,Italian Serie A,26,77,11500000.0
+De Ligt leaves Juventus,Most likely external (GB),1,A. Romagnoli,AC Milan,Italian Serie A,26,82,31500000.0
+De Ligt leaves Juventus,Most likely external (GB),2,S. de Vrij,Inter,Italian Serie A,29,85,45000000.0
+De Ligt leaves Juventus,Most likely external (GB),3,M. Škriniar,Inter,Italian Serie A,26,86,74000000.0
+De Ligt leaves Juventus,Most likely external (GB),4,A. Bastoni,Inter,Italian Serie A,22,80,44500000.0
+De Ligt leaves Juventus,Most likely external (GB),5,K. Manolas,Napoli,Italian Serie A,30,83,30000000.0
+De Ligt leaves Juventus,"Value pick (<=50% value, age<=25)",1,M. Akanji,Borussia Dortmund,German 1. Bundesliga,25,80,25000000.0
+De Ligt leaves Juventus,"Value pick (<=50% value, age<=25)",2,O. Alderete,Valencia CF,Spain Primera Division,24,74,6000000.0
+De Ligt leaves Juventus,"Value pick (<=50% value, age<=25)",3,Ç. Söyüncü,Leicester City,English Premier League,25,80,25000000.0
+Süle leaves Bayern,Style twin,1,P. Jansson,Brentford,English Premier League,30,75,4600000.0
+Süle leaves Bayern,Style twin,2,D. Zagadou,Borussia Dortmund,German 1. Bundesliga,22,78,20500000.0
+Süle leaves Bayern,Style twin,3,S. Ilsanker,Eintracht Frankfurt,German 1. Bundesliga,32,73,2000000.0
+Süle leaves Bayern,Style twin,4,F. Ballas,FC Erzgebirge Aue,German 2. Bundesliga,28,68,1200000.0
+Süle leaves Bayern,Style twin,5,D. Heintz,Sport-Club Freiburg,German 1. Bundesliga,27,74,4500000.0
+Süle leaves Bayern,Most likely (GB),1,D. Upamecano,FC Bayern München,German 1. Bundesliga,22,82,64000000.0
+Süle leaves Bayern,Most likely (GB),2,L. Hernández,FC Bayern München,German 1. Bundesliga,25,83,44500000.0
+Süle leaves Bayern,Most likely (GB),3,B. Pavard,FC Bayern München,German 1. Bundesliga,25,79,21500000.0
+Süle leaves Bayern,Most likely (GB),4,C. Richards,TSG Hoffenheim,German 1. Bundesliga,21,71,4300000.0
+Süle leaves Bayern,Most likely (GB),5,T. Nianzou,FC Bayern München,German 1. Bundesliga,19,71,4200000.0
+Süle leaves Bayern,Most likely external (GB),1,E. Tapsoba,Bayer 04 Leverkusen,German 1. Bundesliga,22,81,48500000.0
+Süle leaves Bayern,Most likely external (GB),2,J. Tah,Bayer 04 Leverkusen,German 1. Bundesliga,25,78,17500000.0
+Süle leaves Bayern,Most likely external (GB),3,M. Lacroix,VfL Wolfsburg,German 1. Bundesliga,21,79,33000000.0
+Süle leaves Bayern,Most likely external (GB),4,M. Friedrich,1. FC Union Berlin,German 1. Bundesliga,25,78,15500000.0
+Süle leaves Bayern,Most likely external (GB),5,M. Ginter,Borussia Mönchengladbach,German 1. Bundesliga,27,84,42500000.0
+Süle leaves Bayern,"Value pick (<=50% value, age<=25)",1,L. Dietz,FC Würzburger Kickers,German 3. Bundesliga,24,66,1200000.0
+Süle leaves Bayern,"Value pick (<=50% value, age<=25)",2,L. Mühl,FK Austria Wien,Austrian Football Bundesliga,24,69,2000000.0
+Süle leaves Bayern,"Value pick (<=50% value, age<=25)",3,F. Daniliuc,OGC Nice,French Ligue 1,20,73,6000000.0
+Haaland leaves Dortmund,Style twin,1,C. Adams,Southampton,English Premier League,24,76,11500000.0
+Haaland leaves Dortmund,Style twin,2,C. Immobile,Lazio,Italian Serie A,31,87,67500000.0
+Haaland leaves Dortmund,Style twin,3,E. Ávila,CA Osasuna,Spain Primera Division,27,79,20500000.0
+Haaland leaves Dortmund,Style twin,4,A. Rebić,AC Milan,Italian Serie A,27,82,32500000.0
+Haaland leaves Dortmund,Style twin,5,Hwang Ui Jo,FC Girondins de Bordeaux,French Ligue 1,28,76,7500000.0
+Haaland leaves Dortmund,Most likely (GB),1,J. Brandt,Borussia Dortmund,German 1. Bundesliga,25,81,36000000.0
+Haaland leaves Dortmund,Most likely (GB),2,M. Reus,Borussia Dortmund,German 1. Bundesliga,32,85,43000000.0
+Haaland leaves Dortmund,Most likely (GB),3,D. Malen,Borussia Dortmund,German 1. Bundesliga,22,80,33000000.0
+Haaland leaves Dortmund,Most likely (GB),4,T. Hazard,Borussia Dortmund,German 1. Bundesliga,28,82,30500000.0
+Haaland leaves Dortmund,Most likely (GB),5,Reinier,Borussia Dortmund,German 1. Bundesliga,19,71,4500000.0
+Haaland leaves Dortmund,Most likely external (GB),1,André Silva,RB Leipzig,German 1. Bundesliga,25,84,51000000.0
+Haaland leaves Dortmund,Most likely external (GB),2,R. Lewandowski,FC Bayern München,German 1. Bundesliga,32,92,119500000.0
+Haaland leaves Dortmund,Most likely external (GB),3,A. Kramarić,TSG Hoffenheim,German 1. Bundesliga,30,83,35500000.0
+Haaland leaves Dortmund,Most likely external (GB),4,W. Weghorst,VfL Wolfsburg,German 1. Bundesliga,28,83,37000000.0
+Haaland leaves Dortmund,Most likely external (GB),5,Dani Olmo,RB Leipzig,German 1. Bundesliga,23,82,46000000.0
+Haaland leaves Dortmund,"Value pick (<=50% value, age<=25)",1,C. Adams,Southampton,English Premier League,24,76,11500000.0
+Haaland leaves Dortmund,"Value pick (<=50% value, age<=25)",2,V. Osimhen,Napoli,Italian Serie A,22,80,43000000.0
+Haaland leaves Dortmund,"Value pick (<=50% value, age<=25)",3,D. Núñez,SL Benfica,Portuguese Liga ZON SAGRES,22,76,17000000.0
+Rüdiger leaves Chelsea,Style twin,1,T. Mings,Aston Villa,English Premier League,28,78,14000000.0
+Rüdiger leaves Chelsea,Style twin,2,Ç. Söyüncü,Leicester City,English Premier League,25,80,25000000.0
+Rüdiger leaves Chelsea,Style twin,3,J. Giménez,Atlético de Madrid,Spain Primera Division,26,84,52000000.0
+Rüdiger leaves Chelsea,Style twin,4,S. Bornauw,VfL Wolfsburg,German 1. Bundesliga,22,76,11000000.0
+Rüdiger leaves Chelsea,Style twin,5,Rúben Dias,Manchester City,English Premier League,24,87,102500000.0
+Rüdiger leaves Chelsea,Most likely (GB),1,A. Christensen,Chelsea,English Premier League,25,80,28000000.0
+Rüdiger leaves Chelsea,Most likely (GB),2,Azpilicueta,Chelsea,English Premier League,31,83,25000000.0
+Rüdiger leaves Chelsea,Most likely (GB),3,Thiago Silva,Chelsea,English Premier League,36,85,9500000.0
+Rüdiger leaves Chelsea,Most likely (GB),4,M. Sarr,Chelsea,English Premier League,22,74,5500000.0
+Rüdiger leaves Chelsea,Most likely (GB),5,T. Chalobah,Chelsea,English Premier League,21,73,5500000.0
+Rüdiger leaves Chelsea,Most likely external (GB),1,Ç. Söyüncü,Leicester City,English Premier League,25,80,25000000.0
+Rüdiger leaves Chelsea,Most likely external (GB),2,J. Gomez,Liverpool,English Premier League,24,82,43500000.0
+Rüdiger leaves Chelsea,Most likely external (GB),3,Rúben Dias,Manchester City,English Premier League,24,87,102500000.0
+Rüdiger leaves Chelsea,Most likely external (GB),4,C. Romero,Tottenham Hotspur,English Premier League,23,82,41500000.0
+Rüdiger leaves Chelsea,Most likely external (GB),5,I. Konaté,Liverpool,English Premier League,22,78,29500000.0
+Rüdiger leaves Chelsea,"Value pick (<=50% value, age<=25)",1,S. Bornauw,VfL Wolfsburg,German 1. Bundesliga,22,76,11000000.0
+Rüdiger leaves Chelsea,"Value pick (<=50% value, age<=25)",2,M. Wöber,FC Red Bull Salzburg,Austrian Football Bundesliga,23,74,6000000.0
+Rüdiger leaves Chelsea,"Value pick (<=50% value, age<=25)",3,J. Todibo,OGC Nice,French Ligue 1,21,76,15500000.0
+Lewandowski leaves Bayern,Style twin,1,A. Lacazette,Arsenal,English Premier League,30,82,30000000.0
+Lewandowski leaves Bayern,Style twin,2,D. Ings,Aston Villa,English Premier League,28,81,26500000.0
+Lewandowski leaves Bayern,Style twin,3,K. Benzema,Real Madrid CF,Spain Primera Division,33,89,66000000.0
+Lewandowski leaves Bayern,Style twin,4,L. Suárez,Atlético de Madrid,Spain Primera Division,34,88,44500000.0
+Lewandowski leaves Bayern,Style twin,5,M. Arnautović,Bologna,Italian Serie A,32,81,21000000.0
+Lewandowski leaves Bayern,Most likely (GB),1,T. Müller,FC Bayern München,German 1. Bundesliga,31,87,66000000.0
+Lewandowski leaves Bayern,Most likely (GB),2,S. Gnabry,FC Bayern München,German 1. Bundesliga,25,85,64500000.0
+Lewandowski leaves Bayern,Most likely (GB),3,K. Coman,FC Bayern München,German 1. Bundesliga,25,86,81000000.0
+Lewandowski leaves Bayern,Most likely (GB),4,L. Sané,FC Bayern München,German 1. Bundesliga,25,84,56000000.0
+Lewandowski leaves Bayern,Most likely (GB),5,J. Musiala,FC Bayern München,German 1. Bundesliga,18,75,13000000.0
+Lewandowski leaves Bayern,Most likely external (GB),1,E. Haaland,Borussia Dortmund,German 1. Bundesliga,20,88,137500000.0
+Lewandowski leaves Bayern,Most likely external (GB),2,André Silva,RB Leipzig,German 1. Bundesliga,25,84,51000000.0
+Lewandowski leaves Bayern,Most likely external (GB),3,M. Reus,Borussia Dortmund,German 1. Bundesliga,32,85,43000000.0
+Lewandowski leaves Bayern,Most likely external (GB),4,A. Kramarić,TSG Hoffenheim,German 1. Bundesliga,30,83,35500000.0
+Lewandowski leaves Bayern,Most likely external (GB),5,Dani Olmo,RB Leipzig,German 1. Bundesliga,23,82,46000000.0
+Lewandowski leaves Bayern,"Value pick (<=50% value, age<=25)",1,Richarlison,Everton,English Premier League,24,82,46500000.0
+Lewandowski leaves Bayern,"Value pick (<=50% value, age<=25)",2,Santi Mina,RC Celta de Vigo,Spain Primera Division,25,77,15000000.0
+Lewandowski leaves Bayern,"Value pick (<=50% value, age<=25)",3,A. Gouiri,OGC Nice,French Ligue 1,21,78,29000000.0
+Neymar leaves Barcelona (2017),Style twin,1,E. Hazard,Chelsea,English Premier League,25,88,62000000.0
+Neymar leaves Barcelona (2017),Style twin,2,G. dos Santos,LA Galaxy,USA Major League Soccer,27,79,12000000.0
+Neymar leaves Barcelona (2017),Style twin,3,L. Messi,FC Barcelona,Spain Primera Division,29,93,89000000.0
+Neymar leaves Barcelona (2017),Style twin,4,M. Gradel,AFC Bournemouth,English Premier League,28,79,10000000.0
+Neymar leaves Barcelona (2017),Style twin,5,A. Robben,FC Bayern München,German 1. Bundesliga,32,87,34000000.0
+Neymar leaves Barcelona (2017),Most likely (GB),1,L. Messi,FC Barcelona,Spain Primera Division,29,93,89000000.0
+Neymar leaves Barcelona (2017),Most likely (GB),2,André Gomes,FC Barcelona,Spain Primera Division,22,84,39000000.0
+Neymar leaves Barcelona (2017),Most likely (GB),3,A. Turan,FC Barcelona,Spain Primera Division,29,84,26500000.0
+Neymar leaves Barcelona (2017),Most likely (GB),4,Denis Suárez,FC Barcelona,Spain Primera Division,22,80,20000000.0
+Neymar leaves Barcelona (2017),Most likely (GB),5,Rafinha,FC Barcelona,Spain Primera Division,23,80,19000000.0
+Neymar leaves Barcelona (2017),Most likely external (GB),1,Cristiano Ronaldo,Real Madrid CF,Spain Primera Division,31,94,87000000.0
+Neymar leaves Barcelona (2017),Most likely external (GB),2,A. Griezmann,Atlético de Madrid,Spain Primera Division,25,88,68500000.0
+Neymar leaves Barcelona (2017),Most likely external (GB),3,J. Rodríguez,Real Madrid CF,Spain Primera Division,24,87,61000000.0
+Neymar leaves Barcelona (2017),Most likely external (GB),4,G. Bale,Real Madrid CF,Spain Primera Division,26,90,72000000.0
+Neymar leaves Barcelona (2017),Most likely external (GB),5,N. Gaitán,Atlético de Madrid,Spain Primera Division,28,85,32000000.0
+Neymar leaves Barcelona (2017),"Value pick (<=50% value, age<=25)",1,S. El Shaarawy,Roma,Italian Serie A,23,81,23000000.0
+Neymar leaves Barcelona (2017),"Value pick (<=50% value, age<=25)",2,N. De Préville,LOSC Lille,French Ligue 1,25,77,8500000.0
+Neymar leaves Barcelona (2017),"Value pick (<=50% value, age<=25)",3,Gonçalo Guedes,SL Benfica,Portuguese Liga ZON SAGRES,19,74,4900000.0

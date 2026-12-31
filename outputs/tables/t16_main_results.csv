@@ -1,0 +1,16 @@
+family,label,config,events,hit@10,hit@50,hit@50_lo,hit@50_hi,hit@100,median_rank,MRR,MRR_lo,MRR_hi,mean_percentile,internal_hit@50,external_hit@50
+Baseline,Random (expected),,1328,0.0027,0.0137,,,0.0275,1855.0,0.0024,,,0.5,,
+Unsupervised similarity,GMM roles,20 components,1328,0.003,0.0196,0.012,0.0264,0.0301,1392.0,0.0024,0.002,0.003,0.4122,0.0182,0.021
+Unsupervised similarity,Closest overall rating,|overall diff|,1328,0.0045,0.0233,0.0158,0.0316,0.0791,872.0,0.004,0.0032,0.0049,0.3107,0.0287,0.018
+Unsupervised similarity,PCA + kNN,15 components,1328,0.0105,0.0437,0.0331,0.055,0.0753,1065.5,0.0055,0.004,0.007,0.3456,0.0393,0.048
+Unsupervised similarity,kNN (unscaled),"euclidean, raw attributes",1328,0.009,0.0437,0.0331,0.055,0.0745,1074.25,0.006,0.0042,0.0084,0.3484,0.0287,0.0585
+Unsupervised similarity,k-means roles,k=10,1328,0.0068,0.0422,0.0316,0.0527,0.0723,1107.5,0.0067,0.0042,0.0096,0.3492,0.0363,0.048
+Unsupervised similarity,kNN (scaled),"cosine, style+overall+age",1328,0.0098,0.0414,0.0309,0.0527,0.0738,979.5,0.0068,0.0046,0.0096,0.3317,0.0363,0.0465
+Learned pairwise similarity,Naive Bayes,{'var_smoothing': 0.001},1328,0.4202,0.5866,0.5625,0.6122,0.6536,24.5,0.2188,0.2028,0.2355,0.1054,0.8759,0.2999
+Learned pairwise similarity,Decision tree,"{'max_depth': 12, 'min_samples_leaf': 100}",1328,0.5151,0.637,0.613,0.6619,0.7026,8.0,0.2323,0.2169,0.2469,0.0967,1.0,0.2774
+Learned pairwise similarity,MLP (neural net),"{'activation': 'tanh', 'alpha': 0.0001, 'hidden_layer_sizes': (64, 32)}",1328,0.5196,0.6521,0.628,0.677,0.7199,8.0,0.2467,0.2311,0.2634,0.0707,1.0,0.3073
+Learned pairwise similarity,Linear SVM,{'C': 0.1},1328,0.509,0.6529,0.6288,0.68,0.7289,9.0,0.2511,0.236,0.2679,0.0708,1.0,0.3088
+Learned pairwise similarity,AdaBoost,"{'learning_rate': 0.5, 'n_estimators': 200}",1328,0.5053,0.6536,0.628,0.68,0.7244,9.75,0.2514,0.2355,0.268,0.0653,0.9985,0.3118
+Learned pairwise similarity,Logistic regression,"{'C': 0.1, 'penalty': 'l1'}",1328,0.5008,0.6446,0.6205,0.6702,0.7259,10.0,0.2521,0.2371,0.2696,0.0704,0.9909,0.3013
+Learned pairwise similarity,Gradient boosting,"{'learning_rate': 0.1, 'max_depth': 2, 'n_estimators': 100}",1328,0.5105,0.6566,0.6325,0.6822,0.7267,9.0,0.2567,0.2406,0.2747,0.0632,1.0,0.3163
+Learned pairwise similarity,Random forest,"{'max_depth': 14, 'min_samples_leaf': 20, 'n_estimators': 100}",1328,0.5098,0.6551,0.631,0.68,0.7221,9.0,0.2596,0.243,0.2783,0.073,1.0,0.3133

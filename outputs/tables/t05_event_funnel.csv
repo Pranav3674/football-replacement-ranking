@@ -1,0 +1,10 @@
+step,count
+Starter departures (top-20 leagues),11348
+  of which the club still exists in t+1,9241
+Labelled (a newcomer took over the role),7910
+  matched on the same lineup slot,6337
+  matched on the same position group,1573
+Replacement present in version t data,6313
+Replacement in candidate pool (evaluable),5464
+Internal replacements (of labelled),2965
+Goalkeeper events (of evaluable),522

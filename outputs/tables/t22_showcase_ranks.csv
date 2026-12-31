@@ -1,0 +1,10 @@
+case,departed,club,real_replacement,replacement_club_t,rank_style_knn,rank_gradient_boosting,pool_size,part
+Mané leaves Liverpool,S. Mané,Liverpool,D. Núñez,SL Benfica,274.0,495.0,7164,Forward check (summer 2022)
+Casemiro leaves Real Madrid,Casemiro,Real Madrid CF,A. Tchouaméni,AS Monaco,34.0,135.0,2891,Forward check (summer 2022)
+De Ligt leaves Juventus,M. de Ligt,Juventus,Bremer,Torino F.C.,755.0,39.0,3841,Forward check (summer 2022)
+Süle leaves Bayern,N. Süle,FC Bayern München,M. de Ligt,Juventus,1052.0,138.0,3841,Forward check (summer 2022)
+Haaland leaves Dortmund,E. Haaland,Borussia Dortmund,S. Haller,Ajax,275.0,242.0,3536,Forward check (summer 2022)
+Rüdiger leaves Chelsea,A. Rüdiger,Chelsea,K. Koulibaly,Napoli,96.0,159.0,3841,Forward check (summer 2022)
+Rüdiger leaves Chelsea,A. Rüdiger,Chelsea,W. Fofana,Leicester City,65.0,14.0,3841,Forward check (summer 2022)
+Lewandowski leaves Bayern,R. Lewandowski,FC Bayern München,S. Mané,Liverpool,59.0,238.0,7164,Forward check (summer 2022)
+Neymar leaves Barcelona (2017),Neymar,FC Barcelona,O. Dembélé,Borussia Dortmund,149.0,319.0,4358,Historical case (leave-2017-out model)

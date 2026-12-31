@@ -1,0 +1,17 @@
+,,0
+movement_balance,power_strength,-0.596
+attacking_finishing,defending_sliding_tackle,-0.583
+attacking_finishing,defending_standing_tackle,-0.555
+attacking_finishing,defending_marking_awareness,-0.535
+attacking_finishing,mentality_interceptions,-0.488
+attacking_heading_accuracy,movement_balance,-0.448
+attacking_volleys,defending_sliding_tackle,-0.437
+movement_agility,power_strength,-0.424
+attacking_short_passing,skill_long_passing,0.845
+movement_acceleration,movement_sprint_speed,0.871
+mentality_interceptions,defending_marking_awareness,0.887
+mentality_interceptions,defending_sliding_tackle,0.903
+defending_marking_awareness,defending_sliding_tackle,0.911
+defending_marking_awareness,defending_standing_tackle,0.917
+mentality_interceptions,defending_standing_tackle,0.921
+defending_standing_tackle,defending_sliding_tackle,0.965
